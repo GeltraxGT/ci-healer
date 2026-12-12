@@ -26,8 +26,8 @@ the real failed runs:
 | workflow-config | Python `3.99` does not exist (0.93) | [Fix PR #3](https://github.com/GeltraxGT/ci-healer-sandbox/pull/3) — CI green |
 | test-assertion | Failing test (0.90) | [Refusal report](https://github.com/GeltraxGT/ci-healer-sandbox/issues/4) — agent never edits tests |
 
-Dashboard: https://geltraxgt.github.io/ci-healer/ (GitHub Pages; see the
-domain note under Honest limits). Locally:
+Dashboard: https://geltraxgt.github.io/ci-healer/ (GitHub Pages, live).
+Locally:
 
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000/web/
@@ -133,10 +133,6 @@ refusals, PR-body formatting, CLI offline modes. CI runs them on Python
   the GitHub API under the owner token. Diagnosis and fix generation are
   the agent's own code running on the real failed-run logs; each PR body
   says so. The `gh`-based opener in `healer/pr.py` is the general route.
-- **Pages domain note.** The dashboard is deployed to GitHub Pages, but the
-  account's custom-domain routing currently redirects the `github.io` URL
-  to a domain that does not serve it. The deployment itself is correct;
-  the local one-command run above always works.
 - **Snapshot log.** `data/healer-log.json` records the demo runs; it is
   appended by heal attempts, not a live feed.
 
