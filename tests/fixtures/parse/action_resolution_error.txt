@@ -1,0 +1,8 @@
+2026-12-12T07:09:41.1029384Z Requested labels: ubuntu-latest
+2026-12-12T07:09:41.2048173Z Job defined at: GeltraxGT/ci-healer-sandbox/.github/workflows/ci.yml@refs/heads/main
+2026-12-12T07:09:41.3312098Z Waiting for a runner to pick up this job...
+2026-12-12T07:09:42.4029912Z Job is about to start running on the hosted runner: GitHub Actions 1000001234 (hosted)
+2026-12-12T07:09:43.9182736Z Prepare all required actions
+2026-12-12T07:09:43.9182736Z Getting action download info
+2026-12-12T07:09:44.1029384Z Error: Unable to resolve action `actions/checkout@v99`, not found
+2026-12-12T07:09:44.2155667Z ##[error]Unable to resolve action `actions/checkout@v99`, not found

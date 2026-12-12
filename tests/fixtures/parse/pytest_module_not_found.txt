@@ -1,0 +1,32 @@
+2026-12-12T06:56:01.1029384Z Requested labels: ubuntu-latest
+2026-12-12T06:56:01.2048173Z Job defined at: GeltraxGT/ci-healer-sandbox/.github/workflows/ci.yml@refs/heads/main
+2026-12-12T06:56:02.3312098Z ##[group]Run actions/checkout@v4
+2026-12-12T06:56:02.4029912Z with:
+2026-12-12T06:56:02.4029912Z   repository: GeltraxGT/ci-healer-sandbox
+2026-12-12T06:56:03.9182736Z Syncing repository: GeltraxGT/ci-healer-sandbox
+2026-12-12T06:56:04.1029384Z ##[endgroup]
+2026-12-12T06:56:04.2155667Z ##[group]Set up Python 3.12
+2026-12-12T06:56:04.9182736Z Successfully setup CPython (3.12.7)
+2026-12-12T06:56:05.1029384Z ##[endgroup]
+2026-12-12T06:56:05.2155667Z ##[group]Run tests
+2026-12-12T06:56:05.3312098Z ##[command]/opt/hostedtoolcache/Python/3.12.7/x64/bin/python -m pytest -q
+2026-12-12T06:56:06.9182736Z ============================= test session starts ==============================
+2026-12-12T06:56:06.9182736Z platform linux -- Python 3.12.7, pytest-8.3.4, pluggy-1.5.0
+2026-12-12T06:56:06.9182736Z collected 0 items / 1 error
+2026-12-12T06:56:06.9182736Z 
+2026-12-12T06:56:07.1029384Z ==================================== ERRORS ====================================
+2026-12-12T06:56:07.1029384Z ___________________ [31m[1mERROR collecting tests/test_weather.py[0m ____________________
+2026-12-12T06:56:07.2155667Z ImportError while importing test module '/home/runner/work/ci-healer-sandbox/ci-healer-sandbox/tests/test_weather.py'.
+2026-12-12T06:56:07.2155667Z Hint: make sure your test modules/packages have valid Python names.
+2026-12-12T06:56:07.3312098Z Traceback (most recent call last):
+2026-12-12T06:56:07.3312098Z   File "/opt/hostedtoolcache/Python/3.12.7/x64/lib/python3.12/site-packages/_pytest/python.py", line 493, in importtestmodule
+2026-12-12T06:56:07.4029912Z     mod = import_path(
+2026-12-12T06:56:07.4029912Z   File "/home/runner/work/ci-healer-sandbox/ci-healer-sandbox/tests/test_weather.py", line 3, in <module>
+2026-12-12T06:56:07.9182736Z     import requests
+2026-12-12T06:56:07.9182736Z [31mModuleNotFoundError[0m: No module named 'requests'
+2026-12-12T06:56:08.1029384Z =========================== short test summary info ============================
+2026-12-12T06:56:08.1029384Z ERROR tests/test_weather.py
+2026-12-12T06:56:08.2155667Z !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+2026-12-12T06:56:08.2155667Z =============================== 1 error in 0.42s ===============================
+2026-12-12T06:56:08.3312098Z ##[error]Process completed with exit code 2.
+2026-12-12T06:56:08.4029912Z ##[endgroup]
