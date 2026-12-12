@@ -1,0 +1,15 @@
+2026-12-12T07:02:11.1029384Z Requested labels: ubuntu-latest
+2026-12-12T07:02:11.2048173Z Job defined at: GeltraxGT/ci-healer-sandbox/.github/workflows/ci.yml@refs/heads/main
+2026-12-12T07:02:12.3312098Z ##[group]Run actions/checkout@v4
+2026-12-12T07:02:13.9182736Z Syncing repository: GeltraxGT/ci-healer-sandbox
+2026-12-12T07:02:14.1029384Z ##[endgroup]
+2026-12-12T07:02:14.2155667Z ##[group]Run actions/setup-python@v5
+2026-12-12T07:02:14.3312098Z with:
+2026-12-12T07:02:14.3312098Z   python-version: 3.99
+2026-12-12T07:02:14.4029912Z   check-latest: false
+2026-12-12T07:02:14.4029912Z   token: ***
+2026-12-12T07:02:15.9182736Z Version 3.99 was not found in the local cache
+2026-12-12T07:02:15.9182736Z Version 3.99 is not available for Ubuntu 24.04 on x64 architecture.
+2026-12-12T07:02:16.1029384Z ##[error]The version '3.99' with architecture 'x64' was not found for Ubuntu 24.04.
+2026-12-12T07:02:16.1029384Z ##[error]The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json
+2026-12-12T07:02:16.2155667Z ##[endgroup]
