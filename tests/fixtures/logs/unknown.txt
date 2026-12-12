@@ -1,0 +1,4 @@
+Run ./scripts/mystery.sh
+frobnicate: widget flux capacitor misaligned in sector 7
+the gizmo refused to gizmo for reasons unknown to science
+##[error]Process completed with exit code 42.

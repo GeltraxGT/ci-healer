@@ -1,0 +1,6 @@
+Run pip install -r requirements.txt
+Collecting requests
+  Downloading requests-2.32.3-py3-none-any.whl
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=15)")'
+ERROR: Could not install packages due to an OSError: HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+##[error]Process completed with exit code 1.

@@ -1,0 +1,7 @@
+2026-12-12T10:00:01.1234567Z ##[group]Run python -m pytest -q
+2026-12-12T10:00:02.1234567Z collected 0 items / 1 error
+2026-12-12T10:00:02.2234567Z ERROR collecting tests/test_api.py
+2026-12-12T10:00:02.3234567Z tests/test_api.py:3: in <module>
+2026-12-12T10:00:02.4234567Z     import requests
+2026-12-12T10:00:02.5234567Z E   ModuleNotFoundError: No module named 'requests'
+2026-12-12T10:00:02.6234567Z ##[error]Process completed with exit code 2.

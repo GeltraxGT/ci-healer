@@ -1,0 +1,6 @@
+Run python -m compileall app.py
+  File "app.py", line 7
+    def broken(:
+               ^
+SyntaxError: invalid syntax
+##[error]Process completed with exit code 1.

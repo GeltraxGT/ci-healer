@@ -1,0 +1,7 @@
+##[group]Run actions/setup-python@v5
+with:
+  python-version: 3.99
+##[endgroup]
+Error: Version 3.99 was not found in the local cache
+Error: The version '3.99' with architecture 'x64' was not found for Ubuntu 24.04.
+##[error]Process completed with exit code 1.
