@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CI Healer — Crazy Concepts #3</title>
+<meta name="description" content="CI Healer reads failing GitHub Actions logs, diagnoses the failure with a rule-based engine, and opens a fix PR for human review. It never auto-merges.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Crazy Concepts #3</p>
+    <h1>CI Healer</h1>
+    <p class="lede">
+      A self-healing CI agent. It reads failing GitHub Actions logs, diagnoses
+      the failure with a rule-based engine, and opens a fix PR with the
+      diagnosis, log evidence, and verification steps. A human reviews and
+      merges every PR — the agent never auto-merges. Failures outside its
+      allowlist get a clear refusal report, not a guess.
+    </p>
+    <nav class="siblings" aria-label="Crazy Concepts series">
+      <a href="https://github.com/Geltrax69/ask-my-repos">#1 Ask My Repos</a>
+      <a href="https://github.com/Geltrax69/commit-archaeologist">#2 Commit Archaeologist</a>
+      <a href="https://github.com/GeltraxGT/ci-healer" aria-current="page">#3 CI Healer</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Summary">
+    <div class="stat">
+      <span class="stat-value" id="stat-entries">–</span>
+      <span class="stat-label">Heal attempts logged</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-prs">–</span>
+      <span class="stat-label">Fix PRs opened</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-refused">–</span>
+      <span class="stat-label">Refused (out of allowlist)</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-green">–</span>
+      <span class="stat-label">Fix CI green</span>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <label>
+      Failure class
+      <select id="filter-class">
+        <option value="">All classes</option>
+      </select>
+    </label>
+    <label>
+      Action
+      <select id="filter-action">
+        <option value="">All actions</option>
+        <option value="pr_opened">PR opened</option>
+        <option value="refused">Refused</option>
+        <option value="dry_run">Dry run</option>
+      </select>
+    </label>
+    <p class="generated" id="generated"></p>
+  </section>
+
+  <p class="notice" id="notice" role="status"></p>
+
+  <div class="table-scroll" id="table-wrap" hidden>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Time</th>
+          <th scope="col">Repo</th>
+          <th scope="col">Failure class</th>
+          <th scope="col">Confidence</th>
+          <th scope="col">Summary</th>
+          <th scope="col">Action</th>
+          <th scope="col">PR</th>
+          <th scope="col">Outcome</th>
+        </tr>
+      </thead>
+      <tbody id="entries"></tbody>
+    </table>
+  </div>
+
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<footer class="wrap">
+  <p>
+    Rule-based diagnosis by default; an optional bring-your-own-key LLM hook
+    is off unless configured, and LLM-sourced diagnoses are labelled as such.
+    Dry-run is the default — applying a fix is explicit. This dashboard renders
+    <code>data/healer-log.json</code>, which only ever contains real runs.
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
