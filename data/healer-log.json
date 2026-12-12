@@ -1,1 +1,75 @@
-{"entries":[],"generated":null,"version":1}
+{
+  "version": 1,
+  "generated": "2026-12-12T07:04:44Z",
+  "entries": [
+    {
+      "ts": "2026-12-12T07:03:57Z",
+      "repo": "GeltraxGT/ci-healer-sandbox",
+      "run_id": 48944498693,
+      "run_url": "https://github.com/GeltraxGT/ci-healer-sandbox/actions/runs/48944498693",
+      "failure_class": "missing-dependency",
+      "confidence": 0.95,
+      "summary": "ModuleNotFoundError: No module named 'requests' \u2014 package 'requests' is not installed.",
+      "evidence": [
+        "E   ModuleNotFoundError: No module named 'requests'",
+        "import requests",
+        "from app import requests_major_version"
+      ],
+      "action": "pr_opened",
+      "pr_url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/1",
+      "outcome": "fix-ci-green"
+    },
+    {
+      "ts": "2026-12-12T07:04:04Z",
+      "repo": "GeltraxGT/ci-healer-sandbox",
+      "run_id": 48944498651,
+      "run_url": "https://github.com/GeltraxGT/ci-healer-sandbox/actions/runs/48944498651",
+      "failure_class": "action-version",
+      "confidence": 0.95,
+      "summary": "GitHub could not resolve action 'actions/setup-python@v9'.",
+      "evidence": [
+        "##[error]Unable to resolve action `actions/setup-python@v9`, unable to find version `v9`",
+        "error: Unable to resolve action `actions/setup-python@v9`, unable to find version `v9`"
+      ],
+      "action": "pr_opened",
+      "pr_url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/2",
+      "outcome": "fix-ci-green"
+    },
+    {
+      "ts": "2026-12-12T07:04:10Z",
+      "repo": "GeltraxGT/ci-healer-sandbox",
+      "run_id": 48944498679,
+      "run_url": "https://github.com/GeltraxGT/ci-healer-sandbox/actions/runs/48944498679",
+      "failure_class": "workflow-config",
+      "confidence": 0.93,
+      "summary": "Requested Python version 3.99 does not exist / was not found.",
+      "evidence": [
+        "##[error]The version '3.99' with architecture 'x64' was not found for Ubuntu 26.04.",
+        "error: The version '3.99' with architecture 'x64' was not found for Ubuntu 26.04.",
+        "python-version: 3.99",
+        "Version 3.99 was not found in the local cache"
+      ],
+      "action": "pr_opened",
+      "pr_url": "https://github.com/GeltraxGT/ci-healer-sandbox/pull/3",
+      "outcome": "fix-ci-green"
+    },
+    {
+      "ts": "2026-12-12T07:04:17Z",
+      "repo": "GeltraxGT/ci-healer-sandbox",
+      "run_id": 48944498649,
+      "run_url": "https://github.com/GeltraxGT/ci-healer-sandbox/actions/runs/48944498649",
+      "failure_class": "test-assertion",
+      "confidence": 0.9,
+      "summary": "Failing test(s): [100%], test_math.py::test_addition",
+      "evidence": [
+        "test_math.py::test_addition FAILED                                       [100%]",
+        "FAILED test_math.py::test_addition - assert (2 + 2) == 5",
+        "test_math.py:4: AssertionError",
+        "rootdir: /home/runner/work/ci-healer-sandbox/ci-healer-sandbox/scenarios/test-assertion"
+      ],
+      "action": "refused",
+      "pr_url": "https://github.com/GeltraxGT/ci-healer-sandbox/issues/4",
+      "outcome": "n/a"
+    }
+  ]
+}
